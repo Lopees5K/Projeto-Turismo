@@ -88,6 +88,11 @@ h3 {
     margin-bottom: 4px;
 }
 
+#templobeo {
+    margin-top: 20px;
+    margin-bottom: 4px;
+}
+
 .desc {
     color: #333333;
     font-weight: bolder;
@@ -111,3 +116,32 @@ h3 {
     margin-bottom: 4px;
 }
 
+.lista1{
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #591b98;
+}
+
+.lista2{
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #e5245e;
+}
+
+.lista3{
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #e95e10;
+}
+
+.linha2 {
+    border-bottom: 1px #d9d9d9 solid;
+    margin: 40px 0px;
+}
+
+#final {
+    text-align: center;
+}
